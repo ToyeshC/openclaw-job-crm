@@ -1,0 +1,16 @@
+# Secrets
+*.json
+*.env
+secrets/
+
+# Email data
+job-search/filtered_emails.json
+job-search/raw/
+
+# Logs
+scripts/*.log
+scripts/*_cache.json
+memory/
+
+# OS
+.DS_Store
